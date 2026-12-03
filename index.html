@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verdant | Image Discovery</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">verdant<span>.</span></a>
+        <p class="header-note">A little inspiration goes a long way.</p>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <p class="eyebrow">YOUR VISUAL DISCOVERY SPACE</p>
+
+            <h1>
+                See the world<br>
+                <span>differently.</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore beautiful imagery, discover new perspectives,
+                and find inspiration for whatever you're creating.
+            </p>
+        </section>
+
+        <section class="search-section">
+
+            <div class="section-heading">
+                <h2>What are you looking for?</h2>
+                <p>Enter a topic and let your imagination wander.</p>
+            </div>
+
+            <div class="search-bar">
+
+                <label for="searchInput" class="visually-hidden">
+                    Search for images
+                </label>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Try mountains, sunsets, architecture..."
+                >
+
+                <button type="button" id="searchButton">
+                    <span>Search</span>
+                    <span aria-hidden="true">↗</span>
+                </button>
+
+            </div>
+
+            <div class="quick-picks">
+                <span class="quick-label">EXPLORE:</span>
+
+                <button type="button" class="chip">Nature</button>
+                <button type="button" class="chip">Architecture</button>
+                <button type="button" class="chip">Travel</button>
+                <button type="button" class="chip">Wildlife</button>
+            </div>
+
+        </section>
+
+        <section class="results-section">
+
+            <div class="results-heading">
+                <div>
+                    <h2>Your discoveries</h2>
+                    <p id="resultCount">Your visual collection awaits.</p>
+                </div>
+                <span class="results-label">GALLERY</span>
+            </div>
+
+            <div id="results" class="results-grid">
+            </div>
+
+            <div class="empty-state">
+                <div class="empty-icon">✳</div>
+                <h3>Nothing here yet.</h3>
+                <p>
+                    Search for something that inspires you.
+                    Your images will find a home here.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>VERDANT © 2026 · MADE FOR THE CURIOUS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
