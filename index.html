@@ -1,104 +1,116 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Verdant | Image Discovery</title>
+    <title>PixelPulse | Image Discovery</title>
 
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <header class="header">
-        <a href="#" class="logo">verdant<span>.</span></a>
-        <p class="header-note">A little inspiration goes a long way.</p>
+      <a href="#" class="logo">PixelPulse<span>.</span></a>
+      <p class="header-note">A little inspiration goes a long way.</p>
     </header>
 
     <main>
+      <section class="hero">
+        <p class="eyebrow">YOUR VISUAL DISCOVERY SPACE</p>
 
-        <section class="hero">
-            <p class="eyebrow">YOUR VISUAL DISCOVERY SPACE</p>
+        <h1>
+          See the world<br />
+          <span>differently.</span>
+        </h1>
 
-            <h1>
-                See the world<br>
-                <span>differently.</span>
-            </h1>
+        <p class="hero-description">
+          Explore beautiful imagery, discover new perspectives, and find
+          inspiration for whatever you're creating.
+        </p>
+      </section>
 
-            <p class="hero-description">
-                Explore beautiful imagery, discover new perspectives,
-                and find inspiration for whatever you're creating.
-            </p>
-        </section>
+      <section class="search-section">
+        <div class="section-heading">
+          <h2>What are you looking for?</h2>
+          <p>Enter a topic and let your imagination wander.</p>
+        </div>
 
-        <section class="search-section">
+        <div class="search-bar">
+          <form id="searchForm" class="search-bar">
+            <label for="searchInput" class="visually-hidden">
+              Search for images
+            </label>
 
-            <div class="section-heading">
-                <h2>What are you looking for?</h2>
-                <p>Enter a topic and let your imagination wander.</p>
-            </div>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Try mountains, sunsets, architecture..."
+            />
 
-            <div class="search-bar">
+            <button type="submit" id="searchButton">
+              <span>Search</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </form>
+        </div>
 
-                <label for="searchInput" class="visually-hidden">
-                    Search for images
-                </label>
+        <div class="quick-picks">
+          <span class="quick-label">EXPLORE:</span>
 
-                <input
-                    type="search"
-                    id="searchInput"
-                    placeholder="Try mountains, sunsets, architecture..."
-                >
+          <button type="button" class="chip">Nature</button>
+          <button type="button" class="chip">Architecture</button>
+          <button type="button" class="chip">Travel</button>
+          <button type="button" class="chip">Wildlife</button>
+        </div>
+      </section>
 
-                <button type="button" id="searchButton">
-                    <span>Search</span>
-                    <span aria-hidden="true">↗</span>
-                </button>
+      <section class="results-section">
+        <div class="results-heading">
+          <div>
+            <h2>Your discoveries</h2>
+            <p id="resultCount">Your visual collection awaits.</p>
+          </div>
+          <span class="results-label">GALLERY</span>
+        </div>
+        <!--Loading message-->
+        <div id="loadingState" class="status-message" hidden>
+            <div class="spinner"></div>
+            <p>Seaching for beautiful images...</p>
+        </div>
 
-            </div>
+        <!--Error message-->
+        <div id="errorState" class="status-message error-message" hidden>
+            <div class="status-iconn">!</div>
+            <h3>Oops! Something went wrong.</h3>
+            <p>Please check your connection and try again.</p>
+        </div>
 
-            <div class="quick-picks">
-                <span class="quick-label">EXPLORE:</span>
+        <!--No results message-->
+        <div id="noResultsState" class="status-message" hidden>
+            <div class="status-icon">✳</div>
+            <h3>No images found.</h3>
+            <p>Try another keyword to discover something new.</p>            
+        </div>
 
-                <button type="button" class="chip">Nature</button>
-                <button type="button" class="chip">Architecture</button>
-                <button type="button" class="chip">Travel</button>
-                <button type="button" class="chip">Wildlife</button>
-            </div>
+        <!--Image cards go here-->
+        <div id="results" class="results-grid"></div>
 
-        </section>
-
-        <section class="results-section">
-
-            <div class="results-heading">
-                <div>
-                    <h2>Your discoveries</h2>
-                    <p id="resultCount">Your visual collection awaits.</p>
-                </div>
-                <span class="results-label">GALLERY</span>
-            </div>
-
-            <div id="results" class="results-grid">
-            </div>
-
-            <div class="empty-state">
-                <div class="empty-icon">✳</div>
-                <h3>Nothing here yet.</h3>
-                <p>
-                    Search for something that inspires you.
-                    Your images will find a home here.
-                </p>
-            </div>
-
-        </section>
-
+        <!--Initial empty state-->
+        <div class="empty-state">
+          <div class="empty-icon">✳</div>
+          <h3>Nothing here yet.</h3>
+          <p>
+            Search for something that inspires you. Your images will find a home
+            here.
+          </p>
+        </div>
+      </section>
     </main>
 
     <footer>
-        <p>VERDANT © 2026 · MADE FOR THE CURIOUS</p>
+      <p>PIXELPULSE © 2026 · MADE FOR THE CURIOUS</p>
     </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
