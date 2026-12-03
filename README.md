@@ -1,5 +1,5 @@
 
-# PixelPuls – Image Discovery
+# PixelPulse – Image Discovery
 
 PixelPulse is a clean and responsive image-search application designed to help users discover beautiful images based on their interests.
 
